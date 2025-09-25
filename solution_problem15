@@ -1,0 +1,30 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+
+
+    char ch = 'A';
+
+    ch += 7;
+    cout << ch;
+
+    ch -= 3;
+    cout << ch;
+
+    ch += 7; 
+    cout << ch;
+
+    cout << ch; 
+
+    ch += 3;
+    cout << ch;
+
+    ch -= 46;
+    cout << ch;
+
+    cout << endl;
+    return 0;
+
+
+}
